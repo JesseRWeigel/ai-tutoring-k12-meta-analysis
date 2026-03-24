@@ -6,15 +6,15 @@
   "research_mode": "balanced",
   "autonomy_mode": "supervised",
   "active_phase": 1,
-  "phases": [
-    { "number": 1, "name": "Protocol Development", "status": "not_started" },
-    { "number": 2, "name": "Search Strategy", "status": "not_started" },
-    { "number": 3, "name": "Screening", "status": "not_started" },
-    { "number": 4, "name": "Data Extraction", "status": "not_started" },
-    { "number": 5, "name": "Quality Assessment", "status": "not_started" },
-    { "number": 6, "name": "Data Synthesis", "status": "not_started" },
-    { "number": 7, "name": "Manuscript", "status": "not_started" }
-  ],
+  "phases": {
+    "1": { "id": "1", "title": "Protocol Development", "status": "not_started" },
+    "2": { "id": "2", "title": "Search Strategy", "status": "not_started" },
+    "3": { "id": "3", "title": "Screening", "status": "not_started" },
+    "4": { "id": "4", "title": "Data Extraction", "status": "not_started" },
+    "5": { "id": "5", "title": "Quality Assessment", "status": "not_started" },
+    "6": { "id": "6", "title": "Data Synthesis", "status": "not_started" },
+    "7": { "id": "7", "title": "Manuscript", "status": "not_started" }
+  },
   "prisma": {
     "identified_database": 0,
     "identified_other": 0,
