@@ -1,0 +1,30 @@
+{
+  "project_name": "AI-Powered Tutoring Systems for K-12 Mathematics Achievement",
+  "project_type": "systematic",
+  "model_profile": "meta-analysis-focused",
+  "created": "2026-03-24",
+  "research_mode": "balanced",
+  "autonomy_mode": "supervised",
+  "active_phase": 1,
+  "phases": [
+    { "number": 1, "name": "Protocol Development", "status": "not_started" },
+    { "number": 2, "name": "Search Strategy", "status": "not_started" },
+    { "number": 3, "name": "Screening", "status": "not_started" },
+    { "number": 4, "name": "Data Extraction", "status": "not_started" },
+    { "number": 5, "name": "Quality Assessment", "status": "not_started" },
+    { "number": 6, "name": "Data Synthesis", "status": "not_started" },
+    { "number": 7, "name": "Manuscript", "status": "not_started" }
+  ],
+  "prisma": {
+    "identified_database": 0,
+    "identified_other": 0,
+    "duplicates_removed": 0,
+    "records_screened": 0,
+    "records_excluded_title_abstract": 0,
+    "full_texts_assessed": 0,
+    "full_texts_excluded": 0,
+    "studies_included": 0,
+    "studies_in_meta_analysis": 0
+  },
+  "conventions": {}
+}

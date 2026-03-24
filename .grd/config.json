@@ -1,0 +1,39 @@
+{
+  "project": {
+    "name": "AI-Powered Tutoring Systems for K-12 Mathematics Achievement",
+    "type": "systematic",
+    "model_profile": "meta-analysis-focused",
+    "created": "2026-03-24"
+  },
+  "research_question": {
+    "population": "K-12 students",
+    "intervention": "AI-powered tutoring systems",
+    "comparator": "Traditional instruction or no tutoring",
+    "outcome": "Mathematics achievement outcomes",
+    "study_designs": ["RCT", "quasi-experimental"],
+    "date_range": {
+      "start": 2018,
+      "end": 2026
+    }
+  },
+  "databases": [
+    "PubMed",
+    "ERIC",
+    "PsycINFO",
+    "Web of Science"
+  ],
+  "quality_assessment": {
+    "rct_tool": "RoB 2",
+    "quasi_experimental_tool": "ROBINS-I"
+  },
+  "synthesis": {
+    "method": "random-effects meta-analysis",
+    "effect_measure": "standardized mean difference",
+    "heterogeneity": ["I-squared", "Q-statistic", "prediction intervals"],
+    "publication_bias": ["funnel plot", "Egger test", "trim-and-fill"]
+  },
+  "modes": {
+    "research": "balanced",
+    "autonomy": "supervised"
+  }
+}
