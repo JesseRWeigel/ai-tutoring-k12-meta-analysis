@@ -1,30 +1,224 @@
 {
   "project_name": "AI-Powered Tutoring Systems for K-12 Mathematics Achievement",
-  "project_type": "systematic",
-  "model_profile": "meta-analysis-focused",
-  "created": "2026-03-24",
+  "created_at": "2026-03-24T17:09:24.947526+00:00",
+  "updated_at": "2026-03-24T19:01:20.291857+00:00",
+  "current_milestone": "v1.0",
+  "current_phase": "",
+  "current_plan": "PLAN-02-search",
+  "phases": {
+    "1": {
+      "id": "1",
+      "title": "Protocol Development",
+      "status": "completed",
+      "current_plan": "PLAN-01-protocol",
+      "plans_completed": [
+        "PLAN-01-protocol"
+      ],
+      "plans_total": 1,
+      "started_at": "2026-03-24T17:15:00.000000+00:00",
+      "completed_at": "2026-03-24T17:47:18.426826+00:00",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    },
+    "2": {
+      "id": "2",
+      "title": "Search Strategy",
+      "status": "completed",
+      "current_plan": "PLAN-02-search",
+      "plans_completed": [],
+      "plans_total": 1,
+      "started_at": "2026-03-24T17:48:00.000000+00:00",
+      "completed_at": "2026-03-24T19:01:20.291656+00:00",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    },
+    "3": {
+      "id": "3",
+      "title": "Screening",
+      "status": "not_started",
+      "current_plan": "",
+      "plans_completed": [],
+      "plans_total": 0,
+      "started_at": "",
+      "completed_at": "",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    },
+    "4": {
+      "id": "4",
+      "title": "Data Extraction",
+      "status": "not_started",
+      "current_plan": "",
+      "plans_completed": [],
+      "plans_total": 0,
+      "started_at": "",
+      "completed_at": "",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    },
+    "5": {
+      "id": "5",
+      "title": "Quality Assessment",
+      "status": "not_started",
+      "current_plan": "",
+      "plans_completed": [],
+      "plans_total": 0,
+      "started_at": "",
+      "completed_at": "",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    },
+    "6": {
+      "id": "6",
+      "title": "Data Synthesis",
+      "status": "not_started",
+      "current_plan": "",
+      "plans_completed": [],
+      "plans_total": 0,
+      "started_at": "",
+      "completed_at": "",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    },
+    "7": {
+      "id": "7",
+      "title": "Manuscript",
+      "status": "not_started",
+      "current_plan": "",
+      "plans_completed": [],
+      "plans_total": 0,
+      "started_at": "",
+      "completed_at": "",
+      "verification_status": "",
+      "studies_screened": 0,
+      "studies_included": 0,
+      "studies_excluded": 0
+    }
+  },
+  "conventions": {
+    "research_question": {
+      "field": "research_question",
+      "value": "What is the effectiveness of AI-powered tutoring systems on mathematics achievement in K-12 students compared to traditional instruction, non-AI technology, no tutoring, or human tutoring? Primary: overall pooled effect (Hedges' g). Secondary: moderation by grade level, AI system type, dosage, developer involvement, and SES.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:07:59.534144+00:00",
+      "rationale": "Defined in PROTOCOL-v1.md \u00a72b. Addresses gap in literature for modern AI era (2018-2026) in K-12 mathematics."
+    },
+    "inclusion_criteria": {
+      "field": "inclusion_criteria",
+      "value": "Population: K-12 students (ages 5-18), any country. Intervention: AI-powered tutoring systems for mathematics (must employ ML, knowledge tracing, NLP/LLM, neural network student modeling, knowledge space theory, or rule-based expert systems with adaptation). Comparator: BAU, active control (non-AI tech), no tutoring/waitlist, or human tutoring. Outcomes: Math achievement via standardized tests, researcher-developed assessments (\u03b1\u22650.60), or curriculum-embedded assessments independent of AI platform. Designs: RCTs and quasi-experimental with comparison group and pre-test, N\u226520. Dates: Jan 2018\u2013Dec 2026. Language: English. Duration: \u22652 weeks. Publication types: journal articles, conference papers, dissertations, technical reports, preprints.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:04.857426+00:00",
+      "rationale": "Full PICO criteria defined in eligibility-criteria.md with AI classification decision tree."
+    },
+    "exclusion_criteria": {
+      "field": "exclusion_criteria",
+      "value": "10 categories: (1) Non-AI systems (fixed branching only), (2) Platform-internal outcomes only, (3) No comparison group, (4) Non-mathematics outcomes only, (5) Duplicate reports, (6) Single-session/duration <2 weeks, (7) University/college students, (8) Teacher training studies, (9) Non-empirical (reviews, commentaries, protocols), (10) Insufficient data for effect size computation after author contact.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:08.074146+00:00",
+      "rationale": "Defined in eligibility-criteria.md. Covers all anticipated exclusion scenarios with clear decision rules."
+    },
+    "search_databases_and_dates": {
+      "field": "search_databases_and_dates",
+      "value": "Databases: (1) PubMed/MEDLINE, (2) ERIC (EBSCOhost), (3) PsycINFO (EBSCOhost or Ovid), (4) Web of Science (SSCI, ESCI, CPCI-SSH). Supplementary: ProQuest Dissertations & Theses, conference proceedings (AIED, EDM, LAK, L@S), IES/WWC, trial registries (ClinicalTrials.gov, ICTRP), preprint servers (EdArXiv, SSRN), Google Scholar (first 200 results per query). Citation chasing: backward (5 existing reviews) and forward (5-8 seminal studies via Google Scholar). Date range: January 2018\u2013December 2026.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:12.559646+00:00",
+      "rationale": "Defined in PROTOCOL-v1.md \u00a73b. Comprehensive coverage across education, psychology, and interdisciplinary sources plus grey literature."
+    },
+    "search_strategy": {
+      "field": "search_strategy",
+      "value": "Four concept blocks combined with AND: (A) AI tutoring systems \u2014 MeSH/descriptors + free-text + 13 named systems, (B) K-12 students, (C) Mathematics, (D) Achievement outcomes. Terms within blocks combined with OR. Database-specific syntax: MeSH for PubMed, ERIC descriptors, PsycINFO thesaurus, free-text for WoS. No study design filter applied (screen manually). Validated against gold-standard set of 10-12 known studies. PRESS 2015 checklist self-review applied.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:20.998407+00:00",
+      "rationale": "Defined in PROTOCOL-v1.md \u00a73c and PLAN-02-search.md. Maximizes sensitivity by avoiding design filters."
+    },
+    "quality_assessment_tool": {
+      "field": "quality_assessment_tool",
+      "value": "RCTs: Cochrane RoB 2 (5 domains). Quasi-experimental: ROBINS-I (7 domains). Both augmented with AI-tutoring-specific signaling questions for contamination, implementation fidelity, and platform-internal outcomes. Assessment by one reviewer, verified by a second. Summary RoB table and RoB plot in manuscript.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:24.198402+00:00",
+      "rationale": "Defined in PROTOCOL-v1.md \u00a73f. RoB 2 and ROBINS-I are gold-standard tools; AI-specific augmentation addresses unique threats."
+    },
+    "outcome_definitions": {
+      "field": "outcome_definitions",
+      "value": "Primary: Mathematics achievement (Hedges' g). Outcome hierarchy: (1) standardized test > (2) researcher-developed (\u03b1\u22650.60) > (3) curriculum-embedded independent of AI platform. Score scope: total math > broadest subtest > specific subtest. Timing: immediate post-test for primary; delayed post-test for retention analysis. Analytic approach: adjusted scores > gain scores > raw post-test. Secondary outcomes: achievement by math domain, retention, differential effects by subgroup.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:27.854213+00:00",
+      "rationale": "Defined in PROTOCOL-v1.md \u00a73e and outcome-extraction-rules.md. Clear hierarchy prevents post-hoc outcome selection."
+    },
+    "effect_size_measure": {
+      "field": "effect_size_measure",
+      "value": "Hedges' g (SMD with small-sample correction). Formula: g = d \u00d7 J, where J = 1 - 3/(4df-1). Positive values = AI tutoring outperformed comparator. Computation priority: (1) adjusted means from ANCOVA, (2) pre-post means (Morris 2008), (3) raw post-test means, (4) test statistics (t, F, \u03b7\u00b2), (5) exact p-values, (6) reported effect sizes (convert to g), (7) dichotomous outcomes (probit/OR conversion). Cluster-RCT correction: DEFF = 1+(m-1)\u00d7ICC; default ICC 0.20 (classroom), 0.15 (school).",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:37.697835+00:00",
+      "rationale": "Defined in outcome-extraction-rules.md. Hedges' g standard for education meta-analyses; priority order prevents cherry-picking."
+    },
+    "synthesis_method": {
+      "field": "synthesis_method",
+      "value": "Random-effects meta-analysis using REML estimation. Dependency handling: Robust Variance Estimation (RVE) with correlated-and-hierarchical effects (CHE) working model, assumed within-study \u03c1=0.60 (sensitivity at 0.40, 0.80). Small-sample corrections (Satterthwaite df). Software: R with metafor (rma.mv), clubSandwich (CR2), meta, dmetar, weightr. Model: random = ~1|study_id/es_id. Qualitative synthesis for subsets with insufficient data for pooling.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:43.007399+00:00",
+      "rationale": "Defined in analysis-plan.md \u00a72. RVE-CHE handles dependent effect sizes without requiring exact within-study correlations."
+    },
+    "heterogeneity_assessment": {
+      "field": "heterogeneity_assessment",
+      "value": "Q statistic (p<0.10 threshold), I\u00b2 (low <25%, moderate 25-75%, substantial >75%), \u03c4\u00b2 (between-study variance), \u03c4, and 95% prediction intervals. If I\u00b2>50%, proceed with pre-specified moderator analyses (subgroup and meta-regression).",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:46.321695+00:00",
+      "rationale": "Defined in analysis-plan.md \u00a73. Standard heterogeneity metrics with prediction intervals for clinical interpretability."
+    },
+    "publication_bias_assessment": {
+      "field": "publication_bias_assessment",
+      "value": "Visual: funnel plot + contour-enhanced funnel plot. Statistical (require k\u226510): Egger's regression, trim-and-fill, PET-PEESE, 3-parameter selection model (Vevea-Hedges via weightr), p-curve (dmetar). Grey literature comparison: published vs. grey literature pooled effects. If significantly different, report both estimates.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:50.253017+00:00",
+      "rationale": "Defined in analysis-plan.md \u00a77. Multiple complementary methods since no single test is definitive."
+    },
+    "certainty_of_evidence": {
+      "field": "certainty_of_evidence",
+      "value": "GRADE framework across 5 domains: risk of bias, inconsistency, indirectness, imprecision, publication bias. Rated High/Moderate/Low/Very Low for each comparison. Downgrade criteria: RoB if majority high-RoB; inconsistency if I\u00b2>75% and PI crosses null; imprecision if 95% CI crosses g=0.20 and includes null; publication bias if Egger's significant or trim-and-fill substantially changes estimate. Indirectness unlikely (direct evidence).",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:08:58.660757+00:00",
+      "rationale": "Defined in analysis-plan.md \u00a78 and PROTOCOL-v1.md \u00a73i. GRADE is the standard framework for rating certainty of evidence in systematic reviews."
+    },
+    "sensitivity_analysis_params": {
+      "field": "sensitivity_analysis_params",
+      "value": "12 pre-specified analyses: S1 RCT-only, S2 low/some-concerns RoB only, S3 exclude developer-funded, S4 exclude platform-internal outcomes, S5 exclude pandemic-era (2020-2021), S6 exclude low-confidence AI classifications, S7 fixed-effect model, S8 leave-one-out, S9 alternative \u03c1 (0.40, 0.80), S10 single outcome per study (hierarchy selection), S11 exclude outliers (studentized residuals >3), S12 REML vs DL estimator.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:09:02.704282+00:00",
+      "rationale": "Defined in analysis-plan.md \u00a76. Comprehensive robustness checks covering design, quality, bias, methods, and outlier concerns."
+    },
+    "subgroup_analysis_criteria": {
+      "field": "subgroup_analysis_criteria",
+      "value": "3 priority tiers, minimum k=5 per subgroup. Priority 1 (always): grade level (elem/middle/high), comparison condition (BAU vs no-tutoring), AI system type (knowledge-tracing/adaptive/generative). Priority 2 (if k\u22655): study design (RCT/QE), developer involvement, implementation context (supplemental/replacement), dosage category (<10h/10-30h/>30h). Priority 3 (exploratory): SES (>50% FRL vs other), math domain, pandemic-era, outcome type. Meta-regression for continuous moderators (dosage hours, publication year, sample size) if k\u226510. Mixed-effects models for subgroups. PROGRESS-Plus equity framework where data permit.",
+      "locked_by": "PLAN-01-protocol",
+      "locked_at": "2026-03-24T18:09:09.027226+00:00",
+      "rationale": "Defined in analysis-plan.md \u00a74-5. Pre-specified to prevent data-dredging; tiered to manage multiple comparisons."
+    }
+  },
+  "decisions": [],
+  "results": {},
   "research_mode": "balanced",
   "autonomy_mode": "supervised",
-  "active_phase": 1,
-  "phases": {
-    "1": { "id": "1", "title": "Protocol Development", "status": "not_started" },
-    "2": { "id": "2", "title": "Search Strategy", "status": "not_started" },
-    "3": { "id": "3", "title": "Screening", "status": "not_started" },
-    "4": { "id": "4", "title": "Data Extraction", "status": "not_started" },
-    "5": { "id": "5", "title": "Quality Assessment", "status": "not_started" },
-    "6": { "id": "6", "title": "Data Synthesis", "status": "not_started" },
-    "7": { "id": "7", "title": "Manuscript", "status": "not_started" }
-  },
-  "prisma": {
-    "identified_database": 0,
-    "identified_other": 0,
-    "duplicates_removed": 0,
-    "records_screened": 0,
-    "records_excluded_title_abstract": 0,
-    "full_texts_assessed": 0,
-    "full_texts_excluded": 0,
-    "studies_included": 0,
-    "studies_in_meta_analysis": 0
-  },
-  "conventions": {}
+  "total_tasks_completed": 0,
+  "total_verification_passes": 0,
+  "total_verification_failures": 0,
+  "total_studies_identified": 0,
+  "total_studies_screened": 0,
+  "total_studies_included": 0,
+  "total_studies_excluded": 0,
+  "databases_searched": [],
+  "prospero_id": "",
+  "protocol_doi": ""
 }
