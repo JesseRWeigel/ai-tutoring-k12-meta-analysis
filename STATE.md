@@ -8,14 +8,14 @@
 - **Autonomy mode**: supervised
 
 ## Active Phase
-- **Phase**: 1 — Protocol Development
-- **Status**: not_started
+- **Phase**: 3 — Screening
+- **Status**: not_started (blocked on database search execution — see README "What Remains")
 
 ## Phase Progress
 | Phase | Name | Status |
 |-------|------|--------|
-| 1 | Protocol Development | not_started |
-| 2 | Search Strategy | not_started |
+| 1 | Protocol Development | completed |
+| 2 | Search Strategy | completed |
 | 3 | Screening | not_started |
 | 4 | Data Extraction | not_started |
 | 5 | Quality Assessment | not_started |
@@ -32,3 +32,5 @@
 - **Full texts excluded**: 0
 - **Studies included**: 0
 - **Studies in meta-analysis**: 0
+
+> Detailed machine-maintained state lives in `.grd/STATE.md` and `.grd/state.json`.

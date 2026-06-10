@@ -1,3 +1,6 @@
 .scratch/
 .env*.local
 *.tmp
+firebase-debug.log
+.grd/.state.lock
+.taisho-result.json
